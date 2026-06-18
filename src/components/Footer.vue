@@ -1,5 +1,5 @@
 <template>
 
-Copyright &copy;
+Copyright
 
 </template>
