@@ -1,9 +1,15 @@
 <template>
-    <Navbar />
+    <main class="min-h-screen overflow-hidden bg-[#fffdf4] text-[#262626]">
 
-    <router-view />
+        <section class="relative px-6 py-10 lg:px-8">
+            <Navbar />
+        </section>
 
-    <Footer />
+        <router-view />
+
+        <Footer />
+
+    </main>
 </template>
 
 <script setup>
